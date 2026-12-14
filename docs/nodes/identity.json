@@ -5,7 +5,14 @@
   "label": "This identity graph",
   "text": "A single source describing Fab for any AI tool: local symlinked file for his own agents, static JSON API for everyone else.",
   "url": "https://github.com/fabriziosalmi/identity",
-  "out": [],
+  "out": [
+    {
+      "rel": "links_to",
+      "node": "repodocs",
+      "label": "repodocs",
+      "href": "https://fabriziosalmi.github.io/identity/nodes/repodocs.json"
+    }
+  ],
   "in": [
     {
       "rel": "maintains",

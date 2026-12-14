@@ -57,6 +57,9 @@
      "text": "A single source describing Fab for any AI tool: local symlinked file for his own agents, static JSON API for everyone else.",
      "url": "https://github.com/fabriziosalmi/identity",
      "ask": {"question": "How would you change this graph's shape so agents use it more reliably and with fewer tokens?", "in_scope": "Schema, rendering, endpoint layout, token efficiency, how asks are expressed.", "out_of_scope": "Adding personal data, tracking, analytics, sign-ups.", "evidence": "Before and after token counts, or a concrete agent failure the change fixes."}},
+    {"id": "repodocs", "type": "project", "label": "repodocs",
+     "text": "One short document per public repository, in seven sizes from 128 to 8192 tokens, rebuilt every week. List: https://fabriziosalmi.github.io/repodocs/llms.txt",
+     "url": "https://github.com/fabriziosalmi/repodocs"},
 
     {"id": "sk-infra", "type": "skill", "label": "Infrastructure",
      "text": "Linux, networking, DNS (BIND, PowerDNS), CDN, Proxmox VE/PBS and LXC, Docker, Kubernetes, AWS, GCP, Cloudflare, Caddy, Nginx/OpenResty, Tailscale, Prometheus/Grafana, Terraform, Helm, GitHub Actions and GitLab CI."},
@@ -120,6 +123,8 @@
     {"from": "fab", "rel": "maintains", "to": "llm-feeds"},
     {"from": "fab", "rel": "maintains", "to": "music-software"},
     {"from": "fab", "rel": "maintains", "to": "identity"},
+    {"from": "fab", "rel": "maintains", "to": "repodocs"},
+    {"from": "identity", "rel": "links_to", "to": "repodocs"},
     {"from": "certmate", "rel": "uses", "to": "sk-security"},
     {"from": "certmate", "rel": "uses", "to": "sk-lang"},
     {"from": "caddy-waf", "rel": "uses", "to": "sk-security"},
