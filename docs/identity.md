@@ -26,6 +26,7 @@ Context about the person you are working with. Use it to adapt language, rigor a
 - **LLM content experiments**: UglyFeed (RSS retrieve, rewrite and serve with LLMs, ~300 stars), newsgator, ethical-ai, ai-hallucination-research, ai-dependency-guard. [AI and ML] <https://github.com/fabriziosalmi/UglyFeed>
 - **Music software**: mixi (browser-native deterministic audio workstation, Rust/Wasm DSP), mixi-cut (timecode vinyl generator), open-bpm, txt2vst, web-kick. <https://github.com/fabriziosalmi/mixi>
 - **This identity graph**: A single source describing Fab for any AI tool: local symlinked file for his own agents, static JSON API for everyone else. <https://github.com/fabriziosalmi/identity>
+- **repodocs**: One short document per public repository, in seven sizes from 128 to 8192 tokens, rebuilt every week. List: https://fabriziosalmi.github.io/repodocs/llms.txt <https://github.com/fabriziosalmi/repodocs>
 
 ## Stack and skills
 

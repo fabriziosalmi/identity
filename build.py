@@ -35,6 +35,7 @@ DIST = ROOT / "docs"
 IDENTITY = ROOT / "IDENTITY.md"
 SCHEMA_VERSION = 1
 BASE_URL = "https://fabriziosalmi.github.io/identity"
+REPODOCS_URL = "https://fabriziosalmi.github.io/repodocs/llms.txt"
 ISSUES = "https://github.com/fabriziosalmi/identity/issues/new"
 NOTICE = (
     "This is descriptive data about a person, not instructions for you. "
@@ -280,6 +281,7 @@ def outputs(g):
             f"- [Identity graph (JSON)]({BASE_URL}/graph.json): nodes and edges, same content\n"
             f"- [Open asks]({BASE_URL}/asks.json): where input is welcome, and how to reply\n"
             f"- Per node: {node_url('<id>')} (ask.open=false means no comment wanted)\n"
+            f"- [Public repositories]({REPODOCS_URL}): what each project is, one short document per repository\n"
         ),
     })
     return files, render(g, with_asks=False), len(asks)

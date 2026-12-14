@@ -96,6 +96,12 @@
       "href": "https://fabriziosalmi.github.io/identity/nodes/identity.json"
     },
     {
+      "rel": "maintains",
+      "node": "repodocs",
+      "label": "repodocs",
+      "href": "https://fabriziosalmi.github.io/identity/nodes/repodocs.json"
+    },
+    {
       "rel": "prefers",
       "node": "p-language",
       "label": "Language",

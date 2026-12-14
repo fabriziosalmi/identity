@@ -168,6 +168,13 @@
       }
     },
     {
+      "id": "repodocs",
+      "type": "project",
+      "label": "repodocs",
+      "text": "One short document per public repository, in seven sizes from 128 to 8192 tokens, rebuilt every week. List: https://fabriziosalmi.github.io/repodocs/llms.txt",
+      "url": "https://github.com/fabriziosalmi/repodocs"
+    },
+    {
       "id": "sk-infra",
       "type": "skill",
       "label": "Infrastructure",
@@ -371,6 +378,16 @@
       "from": "fab",
       "rel": "maintains",
       "to": "identity"
+    },
+    {
+      "from": "fab",
+      "rel": "maintains",
+      "to": "repodocs"
+    },
+    {
+      "from": "identity",
+      "rel": "links_to",
+      "to": "repodocs"
     },
     {
       "from": "certmate",
